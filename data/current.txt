@@ -1,5 +1,5 @@
-date=2026-12-10
+date=2026-12-11
 saison=3
-challenge_id=5eATJQ6EuLMYI02n
+challenge_id=fiQxHaO3qigVonHe
 twitch_channel=comte_L
 youtube_playlist=PLHQFZFMnBYhLZmNmTBlrAg27XfiAvELdQ
