@@ -1,5 +1,5 @@
-date=2026-12-21
+date=2026-12-22
 saison=4
-challenge_id=7mjieJkcTYOdp3Fb
+challenge_id=HWbTkpn0jTIa4jtR
 twitch_channel=comte_L
 youtube_playlist=PLHQFZFMnBYhLZmNmTBlrAg27XfiAvELdQ
